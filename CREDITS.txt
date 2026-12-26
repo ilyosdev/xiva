@@ -1,0 +1,10 @@
+Xiva 1855: credits
+
+Uzbek voices
+Gapiring by Gapi (https://gapi.uz), an adaptation of Kyutai Pocket TTS (https://huggingface.co/kyutai/pocket-tts), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Changes made for this game: some voices were moved in pitch and speed, silence was trimmed and loudness was made even.
+The voices are synthetic. They are not recordings of the people in the story.
+
+Map data
+(c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright
