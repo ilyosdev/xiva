@@ -24,7 +24,7 @@ https://www.openstreetmap.org/copyright
 Typeface
 --------
 Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest)
-SIL Open Font License, Version 1.1: https://openfontlicense.org
+SIL Open Font License, Version 1.1: https://openfontlicense.org (the full text is in OFL.txt beside this file)
 
 Software
 --------
