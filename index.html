@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>Xiva 1855: bugungi Xivada 1855-yil odamlari orasida yuring</title><link rel="preload" as="script" href="assets/game-3E299B9103.js">
+<title>Xiva 1855: bugungi Xivada 1855-yil odamlari orasida yuring</title><link rel="preload" as="script" href="assets/game-09606A9056.js">
 <meta name="description" content="Brauzerda oʻynaladigan bepul oʻyin. Bugungi Xivani kezing, koʻchada esa 1855-yil odamlari. Otga mining, odamlar bilan gaplashing, ishlab chaqa toping. Muallif: Ilyos Olimov."><meta name="author" content="Ilyos Olimov"><meta name="theme-color" content="#1f55a0"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313204f'/%3E%3Cpath d='M10 28 12 6h8l2 22z' fill='%23ecdcb8'/%3E%3Cpath d='M11.6 10h8.8l.3 4h-9.4zM11 18h10l.3 4H10.7z' fill='%232f9c98'/%3E%3C/svg%3E">
 <meta property="og:type" content="website"><meta property="og:locale" content="uz_UZ"><meta property="og:title" content="Xiva 1855: brauzerda bepul oʻyin"><meta property="og:description" content="Bugungi Xivani kezing, koʻchada esa 1855-yil odamlari. Otga mining, odamlar bilan gaplashing, ishlab chaqa toping. Muallif: Ilyos Olimov · jild · Acra"><meta property="og:image" content="https://xiva.jild.space/xiva-1855.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kalta Minor yonida egarlangan ot va 1855-yil odamlari"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@ilyosme">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Xiva 1855","applicationCategory":"Game","operatingSystem":"Web browser","inLanguage":"uz","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ilyos Olimov","url":"https://x.com/ilyosme"}}</script>
@@ -74,7 +74,7 @@ body:has(#era.on) #place{opacity:0;transition:opacity .15s}
 
 /* pictures and the page after the last tile */
 #veil{position:fixed;inset:0;background:#120b05;opacity:0;pointer-events:none;transition:opacity .45s}#veil.on{opacity:1}#flash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .9s}#flash.on{opacity:1;transition:none}
-#load{position:fixed;inset:0;display:grid;place-items:center;background:#2a1a0c;font:500 20px/1.6 var(--serif);text-align:center}
+#load{position:fixed;inset:0;z-index:99;display:grid;place-items:center;align-content:center;gap:22px;padding:24px max(24px,env(safe-area-inset-left));background:#2a1a0c;font:500 21px/1.45 var(--serif);text-align:center}#load p{max-width:420px;text-wrap:balance}#load .pri{width:100%;max-width:420px;min-height:58px;font:700 20px/1.2 Onest,system-ui,sans-serif}
 @media(min-aspect-ratio:1/1){#say{padding-bottom:calc(84px + var(--b))}}
 @media(pointer:coarse){#act kbd,#map kbd,#menu kbd{display:none}}@media(pointer:fine){#act{pointer-events:auto;cursor:pointer}}
 /* a phone on its side: shouted words end before the camera button, and the name stands in their first line, so that the face above stays free */
@@ -89,7 +89,8 @@ html.big #tag{font-size:25px}html.big #promise{font-size:18px}html.big #low>.pri
 #say.dark{top:0;padding:24px;display:grid;place-content:center}#say.dark:not(.on){transition:none}#say.dark div{background:none}#say.dark p{font-size:clamp(24px,2.6vw,32px)}#say.dark b:not(:empty){display:block;margin:0 0 5px}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
 @media(min-width:900px) and (min-height:600px){:root{--map:150px}}
-</style></head><body>
+</style></head><body><!-- first of all, or a slow line shows the title and its button before this covers them, and a tap in between is lost -->
+<div id="load" aria-live="polite"><p>Shahar qurilmoqda</p></div>
 <div id="hud" class="wait"><div id="place" aria-live="polite"></div><button id="book"><svg class="i" viewBox="0 0 24 24"><path d="M12 6.2C10 4.6 7 4.2 3.5 4.5v14c3.500-.3 6.500.1 8.500 1.700 2-1.600 5-2 8.500-1.700v-14C17 4.200 14 4.600 12 6.200zM12 6.200v14"/></svg><b></b></button><button id="out"></button>
 <button id="goal"><svg viewBox="0 0 24 24"><path d="M12 1.500L21.500 12H15.500V22.500H8.500V12H2.500z"/></svg><svg class="w" viewBox="0 0 24 24"><path/></svg><span></span></button><button id="map"><canvas></canvas><kbd>M</kbd></button><button id="cam"><svg class="i" viewBox="0 0 24 24"><path/></svg></button><button id="act"><em><svg class="i" viewBox="0 0 24 24"><path/></svg><kbd>E</kbd></em><span></span></button></div>
 <div id="veil"></div><div id="era" aria-hidden="true"><b></b><span></span></div><div id="hint"></div><div id="joy"><i></i></div><div id="say" aria-live="polite"><div><b></b><p></p></div></div><div id="note" aria-live="polite"></div>
@@ -97,6 +98,13 @@ html.big #tag{font-size:25px}html.big #promise{font-size:18px}html.big #low>.pri
 <button id="menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 6.500h16M4 12h16M4 17.500h16"/></svg><kbd>Esc</kbd></button>
 <div id="title"><div id="langs"></div><h1 id="logo"></h1><div id="low"><p id="tag"></p><p id="promise"></p><button id="start" class="pri"></button><div id="links"><button id="live" hidden></button><button id="walk" hidden></button><button id="ish" hidden></button><button id="trip" hidden></button><button id="others" hidden></button></div><div id="by"></div></div></div>
 <div id="credit"><a id="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a><a id="voices" href="CREDITS.txt" target="_blank" rel="noopener" hidden></a></div>
-<div id="flash"></div><div id="load">Shahar qurilmoqda<br>Город строится<br>Building the city</div>
-<script>function BOOT(){const s=document.createElement('script');s.src='assets/game-3E299B9103.js';s.onerror=()=>{document.querySelector('#load').innerHTML='Internet yoʻq. Sahifani yangilang<br>Нет связи. Обновите страницу<br>No connection. Reload the page'};document.body.append(s)}
+<div id="flash"></div>
+<script>
+/* Nobody is told when the download of the game stands still. When nothing of it runs after 20 s there are a sentence and a button, true on a slow line as
+   well: the download goes on behind them, and the game takes #load away itself as soon as it runs. Counted in ticks, and only while the page is seen */
+let late=0;
+const HALT=k=>{const e=document.querySelector("#load");if(e)e.innerHTML=`<p>${["Internet sekin. Oʻyin hali yuklanmadi.","Internet yoʻq. Ulangach, sahifani yangilang."][k]}</p><button type="button" class="pri" onclick="location.reload()">Sahifani yangilash</button>`},watch=setInterval(()=>{if(!document.querySelector("#load"))clearInterval(watch);else if(!document.hidden&&++late===20)HALT(0)},1e3);
+/* no answer at all; it is asked for once more when the browser is on line again */
+const NOLINE=()=>{late=99;HALT(1);addEventListener("online",()=>{late=0;BOOT()},{once:true})};
+function BOOT(){const s=document.createElement('script');s.src='assets/game-09606A9056.js';s.onerror=()=>NOLINE();document.body.append(s)}
 let booted=0;const go=()=>{if(!booted){booted=1;BOOT()}};requestAnimationFrame(()=>setTimeout(go,40));setTimeout(go,900)</script></body></html>
